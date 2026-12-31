@@ -1,8 +1,8 @@
-﻿Access Bank Loan Assistant
+﻿# Access Bank Loan Assistant
 
 An AI-powered loan information and risk assessment application built with Python, LangChain, Retrieval-Augmented Generation (RAG), and machine learning.
 
-Project Overview
+## Project Overview
 
 The Access Bank Loan Assistant combines two capabilities:
 
@@ -12,23 +12,26 @@ Loan Risk Assessment: Uses a trained machine learning classifier to estimate an 
 
 An AI agent selects the appropriate tool depending on the user's request.
 
-Features
 
-Document-based question answering using RAG.
+## Features
 
-Vector search with ChromaDB.
+* Document-based question answering using RAG.
 
-AI agent with tool selection using LangChain.
+* Vector search with ChromaDB.
 
-Machine learning-based loan risk prediction.
+* AI agent with tool selection using LangChain.
 
-Loan case validation and management.
+* Machine learning-based loan risk prediction.
 
-Terminal-based interface.
+* Loan case validation and management.
 
-Banking-style web interface built with Streamlit.
+* Terminal-based interface.
 
-Technologies
+* Banking-style web interface built with Streamlit.
+
+  
+
+## Technologies
 
 Python
 
@@ -46,7 +49,8 @@ Streamlit
 
 Joblib
 
-Running the Application
+
+## Running the Application
 
 Clone the repository:
 
