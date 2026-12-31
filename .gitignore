@@ -1,0 +1,32 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# ChromaDB database
+chroma_store/
+
+# Operating system files
+.DS_Store
+
+# Temporary files
+*.log
+
+# Private project materials
+access_bank_loans.csv
+docs/
+
+
